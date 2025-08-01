@@ -1,0 +1,44 @@
+
+@import "tailwindcss";
+
+
+@layer tailwind-base, primereact, tailwind-utilities;
+
+
+@layer tailwind-utilities {
+    @tailwind utilities;
+}
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none; /* IE and Edge */
+}
+.card-table {
+  background: var(--surface-card);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  height: 80vh;
+}
